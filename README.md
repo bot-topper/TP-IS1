@@ -1,6 +1,6 @@
 # Plataforma de Preguntas y Respuestas — Taller IS1
 
-![Estado](https://img.shields.io/badge/Estado-En%20Desarrollo-blue?style=flat-square)
+![Estado](https://img.shields.io/badge/Estado-Finalizado-blue?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-Web%20%26%20API-000000?style=flat-square&logo=flask&logoColor=white)
 ![Materia](https://img.shields.io/badge/UNRC-Ingenier%C3%ADa%20de%20Software%20I-success?style=flat-square)
